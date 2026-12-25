@@ -1,6 +1,4 @@
-[Reading 13 lines from start (total: 13 lines, 0 remaining)]
-
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="570" viewBox="0 0 1500 570">
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="570" viewBox="0 0 1500 570">
 <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12z" fill="#334155"/></marker></defs><rect width="1500" height="570" fill="#f8fafc"/>
 <text x="750" y="48" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold">Booking Form Webhook — Data Flow</text>
 <g font-family="Arial" text-anchor="middle">
