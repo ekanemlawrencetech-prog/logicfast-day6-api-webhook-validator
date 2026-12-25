@@ -1,0 +1,19 @@
+[Reading 17 lines from start (total: 17 lines, 0 remaining)]
+
+{
+  "record_type": "booking_request",
+  "source_payload": "booking_03.json",
+  "customer": {
+    "name": "Zainab Musa",
+    "phone": "+2348034567003"
+  },
+  "booking": {
+    "service": "Deep cleaning",
+    "preferred_date": "2027-02-02",
+    "guests": 1,
+    "notes": "Bring suitable cleaning supplies."
+  },
+  "workflow_status": "accepted_pending_human_review",
+  "human_review_required": true,
+  "next_step": "Prepare a message or calendar draft only; do not send or book automatically."
+}
