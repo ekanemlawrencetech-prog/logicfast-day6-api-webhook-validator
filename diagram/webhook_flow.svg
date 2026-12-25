@@ -1,0 +1,15 @@
+[Reading 13 lines from start (total: 13 lines, 0 remaining)]
+
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="570" viewBox="0 0 1500 570">
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12z" fill="#334155"/></marker></defs><rect width="1500" height="570" fill="#f8fafc"/>
+<text x="750" y="48" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold">Booking Form Webhook — Data Flow</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="40" y="150" width="220" height="150" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="150" y="190" font-size="24" font-weight="bold">Form</text><text x="150" y="230" font-size="17">name, phone, service</text><text x="150" y="257" font-size="17">date, guests, notes</text>
+<rect x="340" y="150" width="220" height="150" rx="18" fill="#e0e7ff" stroke="#4f46e5" stroke-width="3"/><text x="450" y="190" font-size="24" font-weight="bold">Webhook</text><text x="450" y="230" font-size="17">Receives JSON</text><text x="450" y="257" font-size="17">booking payload</text>
+<rect x="640" y="150" width="220" height="150" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="750" y="190" font-size="24" font-weight="bold">Validation</text><text x="750" y="230" font-size="17">Required fields</text><text x="750" y="257" font-size="17">types + date checks</text>
+<rect x="970" y="75" width="220" height="135" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="1080" y="115" font-size="24" font-weight="bold">Accepted</text><text x="1080" y="151" font-size="17">Clean summary JSON</text><text x="1080" y="178" font-size="17">status + source file</text>
+<rect x="970" y="325" width="220" height="135" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/><text x="1080" y="365" font-size="24" font-weight="bold">Rejected</text><text x="1080" y="401" font-size="17">Original JSON retained</text><text x="1080" y="428" font-size="17">reason .txt file</text>
+<rect x="1270" y="150" width="190" height="150" rx="18" fill="#f1f5f9" stroke="#475569" stroke-width="3"/><text x="1365" y="190" font-size="23" font-weight="bold">Human review</text><text x="1365" y="230" font-size="17">Check accepted</text><text x="1365" y="257" font-size="17">draft before action</text></g>
+<g stroke="#334155" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M260 225H330"/><path d="M560 225H630"/><path d="M860 205H960"/><path d="M860 245C910 245 910 392 960 392"/><path d="M1190 142H1260"/><path d="M1190 392C1240 392 1240 275 1260 275"/></g>
+<g font-family="Arial" font-size="16" fill="#334155" text-anchor="middle"><text x="295" y="205">JSON fields</text><text x="595" y="205">JSON payload</text><text x="910" y="165">valid data</text><text x="910" y="330">invalid data</text><text x="1225" y="120">draft record</text><text x="1225" y="370">review issue</text></g>
+<text x="750" y="525" text-anchor="middle" font-family="Arial" font-size="18">Local simulation only — no live endpoint, account, API key, message, or calendar action.</text></svg>
