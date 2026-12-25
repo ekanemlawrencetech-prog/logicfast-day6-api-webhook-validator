@@ -1,0 +1,19 @@
+[Reading 17 lines from start (total: 17 lines, 0 remaining)]
+
+{
+  "record_type": "booking_request",
+  "source_payload": "booking_01.json",
+  "customer": {
+    "name": "Amara Okafor",
+    "phone": "+2348012345001"
+  },
+  "booking": {
+    "service": "Home cleaning",
+    "preferred_date": "2027-01-15",
+    "guests": 2,
+    "notes": "Please call before arrival."
+  },
+  "workflow_status": "accepted_pending_human_review",
+  "human_review_required": true,
+  "next_step": "Prepare a message or calendar draft only; do not send or book automatically."
+}
