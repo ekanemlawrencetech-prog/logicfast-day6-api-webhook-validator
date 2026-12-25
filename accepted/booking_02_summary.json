@@ -1,0 +1,19 @@
+[Reading 17 lines from start (total: 17 lines, 0 remaining)]
+
+{
+  "record_type": "booking_request",
+  "source_payload": "booking_02.json",
+  "customer": {
+    "name": "Tunde Bello",
+    "phone": "+2348098765002"
+  },
+  "booking": {
+    "service": "Office cleaning",
+    "preferred_date": "2027-01-18",
+    "guests": 4,
+    "notes": "Morning appointment preferred."
+  },
+  "workflow_status": "accepted_pending_human_review",
+  "human_review_required": true,
+  "next_step": "Prepare a message or calendar draft only; do not send or book automatically."
+}
